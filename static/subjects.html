@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management - Subjects</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <h1 class="navbar-title">School Management System</h1>
+            <div class="navbar-links">
+                <a href="/static/students.html" class="nav-link">Students</a>
+                <a href="/static/subjects.html" class="nav-link active">Subjects</a>
+                <a href="/static/marks.html" class="nav-link">Marks</a>
+                <a href="/static/attendance.html" class="nav-link">Attendance</a>
+                <a href="#" id="logoutBtn" class="nav-link logout">Logout</a>
+            </div>
+        </nav>
+        
+        <div class="content">
+            <h2>Subjects Management</h2>
+            
+            <div class="form-section">
+                <h3>Add New Subject</h3>
+                <form id="subjectForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Subject Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="code">Subject Code:</label>
+                            <input type="text" id="code" name="code" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Add Subject</button>
+                </form>
+                
+                <div id="message" class="message"></div>
+            </div>
+            
+            <div class="table-section">
+                <h3>Subjects List</h3>
+                <table id="subjectTable" class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Subject Name</th>
+                            <th>Subject Code</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="subjectList">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/home.js"></script>
+    <script src="/static/js/auth.js"></script>
+<script src="/static/js/subjects.js"></script>
+</body>
+</html>

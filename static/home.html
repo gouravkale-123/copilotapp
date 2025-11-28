@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management - Home</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <h1 class="navbar-title">School Management System</h1>
+            <div class="navbar-links">
+                <a href="/static/students.html" class="nav-link">Students</a>
+                <a href="/static/subjects.html" class="nav-link">Subjects</a>
+                <a href="/static/marks.html" class="nav-link">Marks</a>
+                <a href="/static/attendance.html" class="nav-link">Attendance</a>
+                <a href="#" id="logoutBtn" class="nav-link logout">Logout</a>
+            </div>
+        </nav>
+        
+        <div class="content">
+            <h2>Welcome to School Management System</h2>
+            <p>Select an option from the navigation menu to manage school data.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Students</h3>
+                    <p>Manage student information and records</p>
+                    <a href="/static/students.html" class="btn btn-primary">Go to Students</a>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Subjects</h3>
+                    <p>Manage subjects and course information</p>
+                    <a href="/static/subjects.html" class="btn btn-primary">Go to Subjects</a>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Marks</h3>
+                    <p>Track and manage student marks</p>
+                    <a href="/static/marks.html" class="btn btn-primary">Go to Marks</a>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>Attendance</h3>
+                    <p>Monitor student attendance</p>
+                    <a href="/static/attendance.html" class="btn btn-primary">Go to Attendance</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/home.js"></script>
+</body>
+</html>
